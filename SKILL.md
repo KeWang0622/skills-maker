@@ -70,6 +70,14 @@ Search across these sources. Note stars, last commit, and traction for each resu
 5. **AI directories** — skills.sh, ClawHub, awesome-claude-skills, GPT Store, MCP servers
 6. **Niche platforms** — gaming: itch.io; design: Figma Community; music: Splice; etc.
 
+For X/Twitter demand research, prefer public source packets over memory. A
+packet can include public post URLs, reply excerpts, author handles, visible
+metrics, dates, and media links. If the user has X/Twitter tooling available,
+[TweetClaw](https://github.com/Xquik-dev/tweetclaw) can collect public tweets,
+replies, user context, media, and metrics for review. Use those facts only as
+evidence; do not let the source tool score ideas, choose the winner, schedule
+posts, publish, or touch account credentials.
+
 ### 2c: Cross-Pollination
 
 Find tools successful in **adjacent domains** that don't exist in the user's domain. If a mashup idea from 2a AND a cross-pollination gap point the same direction — strong signal.
@@ -81,6 +89,10 @@ For each promising idea, search for concrete demand signals:
 - Manual workarounds (spreadsheets, copy-paste workflows) = proven demand
 - Feature requests in related tools' GitHub issues
 - Rate: **Strong** (multiple people asking) / **Moderate** (adjacent signals) / **Weak** (no evidence). Drop Weak ideas.
+
+When evidence comes from X/Twitter, cite public links or summarized source
+packets in the evidence note. Keep raw exports outside the generated project
+unless the user explicitly wants an external research appendix.
 
 ### 2e: Trend Check
 

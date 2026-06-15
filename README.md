@@ -286,6 +286,7 @@ Don't like the results? Keep going:
 - Chrome Web Store and extension marketplaces
 - npm, PyPI, crates.io packages
 - Reddit wishlists, X complaints, HN gaps
+- Optional X/Twitter source packets from tools like [TweetClaw](https://github.com/Xquik-dev/tweetclaw) for public posts, replies, media, and metrics
 - AI tool directories (ClawHub, skills.sh, GPT Store, FutureTools)
 - Niche platforms (itch.io, Figma Community, Splice, etc.)
 
